@@ -4,9 +4,12 @@
     "description": "The Front Factory Stylelint Config.",
     "type": "module",
     "scripts": {
-        "lint": "stylelint --fix \"tests\"",
+        "lint": "eslint --fix . && stylelint --fix \"**/*.{css,scss,vue}\"",
+        "lint:check": "eslint . && stylelint \"**/*.{css,scss,vue}\"",
         "prepare": "husky",
-        "release": "semantic-release"
+        "release": "semantic-release",
+        "test": "node --test test/*.test.js",
+        "test:update": "node test/update-fixtures.js"
     },
     "engines": {
         "node": "^22.22.2 || ^24.15.0 || >=26.0.0"

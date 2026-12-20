@@ -1,0 +1,58 @@
+@use "sass:color";
+@use "sass:map";
+@use "sass:math";
+@use "variables" as vars;
+
+$breakpoint: 768px;
+$colors: (
+    primary:#fff,
+    secondary:#333
+);
+
+@function rem($px) {
+    @return math.div($px,16px) * 1rem;
+}
+
+@mixin respond($size:$breakpoint) {
+    @media (min-width: $size) {
+        @content;
+    }
+}
+
+.button {
+    padding: rem(12px) rem(24px);
+    color: map.get($colors, primary);
+
+    &:hover {
+        color: color.adjust(#333, $lightness: -10%);
+    }
+
+    &--large {
+        font-size: rem(20px);
+    }
+
+    .icon {
+        margin-right: 4px;
+    }
+
+    @include respond {
+        padding: rem(16px);
+    }
+
+    @if $breakpoint > 500px {
+        display: block;
+    } @else {
+        display: none;
+    }
+}
+
+@each $name, $color in $colors {
+    .text-#{$name} {
+        color: $color;
+    }
+}
+
+// comment
+a {
+    margin: 1px;
+}

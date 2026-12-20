@@ -1,0 +1,49 @@
+@import "theme.css";
+
+:root {
+    --color-primary: #fff;
+    --spacing: 8px;
+}
+
+@media (width >= 768px) {
+    .card {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: var(--spacing);
+    }
+}
+
+.card {
+    color: rgb(0 0 0 / 0.5);
+    margin: 0;
+    transition: opacity 0.3s ease-in-out, transform 0.3s;
+}
+
+.card:hover,
+.card:focus-visible {
+    opacity: 0.5;
+}
+
+.card > .title::before {
+    content: "→";
+    font-family: "Helvetica Neue", Arial, sans-serif;
+}
+
+a[target="_blank"] {
+    text-decoration: none;
+}
+
+@font-face {
+    font-family: Inter;
+    src: url("inter.woff2") format("woff2");
+}
+
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

@@ -5,5 +5,8 @@
 import config from './index.js';
 
 export default {
-    ...config
+    ...config,
+    ignoreFiles: [
+        'test/fixtures/input.*'
+    ]
 };
