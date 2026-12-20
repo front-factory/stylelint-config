@@ -2,6 +2,21 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.0.0](https://github.com/front-factory/stylelint-config/compare/v2.0.0...v3.0.0) (2026-12-20)
+
+### ⚠ BREAKING CHANGES
+
+* **deps:** requires stylelint ^18.1.0 as a peer dependency
+  (previously ^17.15.0). Overrides of @stylistic/ rules must use the
+  @stylistic/scss/ prefix.
+* the complete code style reports errors on stylesheets
+  that passed before: run `stylelint --fix` once. Vue files are linted.
+
+### Features
+
+* complete the code style with the official configs and lint Vue ([a1071bf](https://github.com/front-factory/stylelint-config/commit/a1071bfb0ac9a0df92d23cccf2e9269119a405d0))
+* **deps:** upgrade to stylelint 18 and align config packages ([b6f82ce](https://github.com/front-factory/stylelint-config/commit/b6f82ce125f63ad6a02576d7fe1e895976402b85))
+
 ## [2.0.0](https://github.com/front-factory/stylelint-config/compare/v1.12.1...v2.0.0) (2026-09-16)
 
 ### ⚠ BREAKING CHANGES
