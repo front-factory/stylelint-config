@@ -3,8 +3,14 @@
 // ============================================================================================= //
 
 import { defineConfig } from 'eslint/config';
-import frontFactoryConfig from '@front-factory/eslint-config';
+import frontFactory from '@front-factory/eslint-config';
 
 export default defineConfig([
-    ...frontFactoryConfig
+    {
+        extends: [
+            frontFactory({
+                env: 'node'
+            })
+        ]
+    }
 ]);
