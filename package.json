@@ -1,7 +1,7 @@
 {
     "name": "@front-factory/stylelint-config",
     "version": "2.0.0",
-    "description": "The Front Factory Stylelint Config.",
+    "description": "One Stylelint config for CSS, SCSS and Vue: best practices and a consistent, auto-fixable code style.",
     "type": "module",
     "scripts": {
         "lint": "eslint --fix . && stylelint --fix \"**/*.{css,scss,vue}\"",
@@ -44,6 +44,11 @@
     },
     "keywords": [
         "stylelint",
+        "stylelint-config",
+        "css",
+        "scss",
+        "vue",
+        "stylistic",
         "front-end"
     ],
     "author": "Front Factory",
