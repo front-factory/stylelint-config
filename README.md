@@ -98,9 +98,10 @@ $sizes:(small:4px,large:16px);
 ```scss
 // After
 $gap: 8px;
+
 $sizes: (
-    small:4px,
-    large:16px
+    small: 4px,
+    large: 16px
 );
 
 .card {
@@ -120,7 +121,7 @@ $sizes: (
 
 - 4 spaces, double quotes, semicolons.
 - Every block on multiple lines, a blank line between rules.
-- One entry per line in Sass maps, a space after the commas of `@each` and the colons of named arguments.
+- One entry per line in Sass maps and a blank line around them, a space after the commas of `@each` and the colons of maps and named arguments.
 - Short, lowercase colors, numbers with a leading zero and no useless units or repeated values.
 - Modern notations: `rgb(0 0 0 / 0.5)`, `@media (width >= 768px)`.
 

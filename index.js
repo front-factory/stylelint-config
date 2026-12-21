@@ -1,5 +1,7 @@
 import stylistic from '@stylistic/stylelint-config';
+import scssDollarVariableEmptyLineBetween from './src/rules/scss-dollar-variable-empty-line-between.js';
 import scssEachCommaSpaceAfter from './src/rules/scss-each-comma-space-after.js';
+import scssMapColonSpaceAfter from './src/rules/scss-map-colon-space-after.js';
 import scssMapMultiline from './src/rules/scss-map-multiline.js';
 import scssNamedArgumentColonSpaceAfter from './src/rules/scss-named-argument-colon-space-after.js';
 
@@ -17,7 +19,9 @@ export default {
     ],
     plugins: [
         '@stylistic/stylelint-plugin',
+        scssDollarVariableEmptyLineBetween,
         scssEachCommaSpaceAfter,
+        scssMapColonSpaceAfter,
         scssMapMultiline,
         scssNamedArgumentColonSpaceAfter
     ],
@@ -72,9 +76,24 @@ export default {
             }
         ],
         'scss/dollar-variable-colon-space-after': 'always',
+        'scss/dollar-variable-empty-line-before': [
+            'always',
+            {
+                except: [
+                    'first-nested'
+                ],
+                ignore: [
+                    'after-comment',
+                    'after-dollar-variable',
+                    'inside-single-line-block'
+                ]
+            }
+        ],
         'scss/dollar-variable-pattern': null,
         'scss/selector-no-redundant-nesting-selector': true,
+        'front-factory/scss-dollar-variable-empty-line-between': true,
         'front-factory/scss-each-comma-space-after': true,
+        'front-factory/scss-map-colon-space-after': true,
         'front-factory/scss-map-multiline': true,
         'front-factory/scss-named-argument-colon-space-after': true
     },

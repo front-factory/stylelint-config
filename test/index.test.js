@@ -70,6 +70,11 @@ test('formats Sass maps, @each variables and named arguments', async () => {
     const cases = {
         '$list: (a, b, c);\n': '$list: (a, b, c);\n',
         '$map: ("a,b": 1, c: 2,);\n': '$map: (\n    "a,b": 1,\n    c: 2,\n);\n',
+        '$a: 1;\n\n$b: 2;\n$map: (k: 1);\n': '$a: 1;\n$b: 2;\n\n$map: (\n    k: 1\n);\n',
+        '.a {\n    $b: 2;\n    $map: (k: 1);\n}\n': '.a {\n    $b: 2;\n\n    $map: (\n        k: 1\n    );\n}\n',
+        '$map: (k: 1);\n$b: 2;\n$c: 3;\n': '$map: (\n    k: 1\n);\n\n$b: 2;\n$c: 3;\n',
+        '$map: (k:1, l:(m:2));\n': '$map: (\n    k: 1,\n    l: (m: 2)\n);\n',
+        '$b: 2;$map: (k: 1);\n': '$b: 2;\n\n$map: (\n    k: 1\n);\n',
         '.a {\n    $map: (k: 1);\n}\n': '.a {\n    $map: (\n        k: 1\n    );\n}\n',
         '@each $key,$value in $map {\n    .a {\n        width: $value;\n    }\n}\n': '@each $key, $value in $map {\n    .a {\n        width: $value;\n    }\n}\n',
         '.a {\n    color: color.adjust(red, $alpha:-0.1);\n}\n': '.a {\n    color: color.adjust(red, $alpha: -0.1);\n}\n'

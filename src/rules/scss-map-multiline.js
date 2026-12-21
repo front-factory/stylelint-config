@@ -3,6 +3,7 @@
 
 import valueParser from 'postcss-value-parser';
 import stylelint from 'stylelint';
+import parseMap from '../utils/parse-map.js';
 
 const ruleName = 'front-factory/scss-map-multiline';
 
@@ -44,13 +45,9 @@ function rule(primary) {
         }
 
         root.walkDecls(/^\$/, (decl) => {
-            const parsed = valueParser(decl.value);
+            const map = parseMap(decl.value);
 
-            const [
-                map
-            ] = parsed.nodes;
-
-            if (parsed.nodes.length !== 1 || map.type !== 'function' || map.value !== '' || !map.nodes.some(node => node.type === 'div' && node.value === ':')) {
+            if (!map) {
                 return;
             }
 

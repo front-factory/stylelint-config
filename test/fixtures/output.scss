@@ -4,9 +4,10 @@
 @use "variables" as vars;
 
 $breakpoint: 768px;
+
 $colors: (
-    primary:#fff,
-    secondary:#333
+    primary: #fff,
+    secondary: #333
 );
 
 @function rem($px) {
