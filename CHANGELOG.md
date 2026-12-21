@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [3.1.0](https://github.com/front-factory/stylelint-config/compare/v3.0.0...v3.1.0) (2026-12-21)
+
+### Features
+
+* enforce empty lines around Sass maps and a space after their colons ([1c1bd15](https://github.com/front-factory/stylelint-config/commit/1c1bd158726a01bcbe273e07719b2128831126c9))
+
 ## [3.0.0](https://github.com/front-factory/stylelint-config/compare/v2.0.0...v3.0.0) (2026-12-20)
 
 ### ⚠ BREAKING CHANGES

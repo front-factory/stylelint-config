@@ -1,6 +1,6 @@
 {
     "name": "@front-factory/stylelint-config",
-    "version": "3.0.0",
+    "version": "3.1.0",
     "description": "One Stylelint config for CSS, SCSS and Vue: best practices and a consistent, auto-fixable code style.",
     "type": "module",
     "scripts": {
